@@ -1,5 +1,7 @@
 # startup-model
 
+![startup-model: plan, pay, own, before you split](docs/img/startup-model-banner.jpg)
+
 Plan pay, ownership, back-pay and cash flow for a founding team, phase by phase, before you split the shares. It runs in your browser, and nothing is sent anywhere.
 
 **Try it:** [idunworks.com/tools/startup-model](https://idunworks.com/tools/startup-model?utm_source=github&utm_medium=readme&utm_campaign=startup-model)
